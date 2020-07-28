@@ -42,7 +42,7 @@ public class BedRoom : MonoBehaviour
 			Irene.GetComponent<CapsuleCollider>().enabled = true;
 
 			Jean.GetComponent<Jean>().following = State.Following;
-			Irene.GetComponent<Irene>().following = State.Following;
+			Irene.GetComponent<NPCController>().following = State.Following;
 
 			Jean.GetComponent<NavMeshAgent>().destination = JeanPos.position;
 			Irene.GetComponent<NavMeshAgent>().destination = IrenePos.position;
@@ -54,7 +54,7 @@ public class BedRoom : MonoBehaviour
 
 		if (QuestLog.GetQuestEntryState("Bedroom", 5) == QuestState.Success)
 		{
-			Door.GetComponent<WallDoor>().setDoor(true);
+			Door.GetComponent<DoorController>().Open(true);
 		}
 	}
 
@@ -88,7 +88,7 @@ public class BedRoom : MonoBehaviour
 				Jean.GetComponent<Animator>().SetBool("Die", true);
 				Jean.GetComponent<CapsuleCollider>().enabled = false;
 
-				Irene.GetComponent<Irene>().following = State.Controlled;
+				Irene.GetComponent<NPCController>().following = State.Controlled;
 				Irene.GetComponent<NavMeshAgent>().destination = IreneBedPosition.position;
 			}
 		}

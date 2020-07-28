@@ -17,7 +17,7 @@ public class script_Room_8 : MonoBehaviour
 	{
 		if (QuestLog.GetQuestEntryState("Room 8", 1) == QuestState.Success)
 		{
-			Door.GetComponent<WallDoor>().opened = true;
+			Door.GetComponent<DoorController>().opened = true;
 		}
 	}
 

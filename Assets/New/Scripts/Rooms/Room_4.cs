@@ -16,7 +16,7 @@ public class script_Room_4 : MonoBehaviour
 
 	void Update()
 	{
-		if (QuestLog.GetQuestEntryState("Room 4", 2) == QuestState.Success) Door.GetComponent<WallDoor>().opened = true;
+		if (QuestLog.GetQuestEntryState("Room 4", 2) == QuestState.Success) Door.GetComponent<DoorController>().opened = true;
 	}
 
 	private void OnTriggerEnter(Collider other)

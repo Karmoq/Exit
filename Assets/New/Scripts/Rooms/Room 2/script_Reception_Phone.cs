@@ -33,7 +33,7 @@ public class script_Reception_Phone : MonoBehaviour, Interactable
 			{
 				DialogueManager.StartConversation("Room 2");
 				QuestLog.SetQuestEntryState("Room 2", 5, QuestState.Success);
-				Door.GetComponent<WallDoor>().opened = true;
+				Door.GetComponent<DoorController>().opened = true;
 			}
 		}
 

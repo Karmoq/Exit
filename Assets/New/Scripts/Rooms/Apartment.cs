@@ -20,12 +20,12 @@ public class Apartment : MonoBehaviour
 
 		if (QuestLog.GetQuestEntryState("Apartment", 1) == QuestState.Success)
 		{
-			Irene.GetComponent<Irene>().setPOI(null);
+			Irene.GetComponent<NPCController>().setPOI(null);
 		}
 
 		if (QuestLog.GetQuestEntryState("Get to know Irene", 3) == QuestState.Success)
 		{
-			Door.GetComponent<WallDoor>().setDoor(true);
+			Door.GetComponent<DoorController>().Open(true);
 		}
 	}
 
@@ -39,12 +39,12 @@ public class Apartment : MonoBehaviour
 
 		if (other.tag == "Player")
 		{
-			Irene.GetComponent<Irene>().following = State.Following;
+			Irene.GetComponent<NPCController>().following = State.Following;
 
 			if (QuestLog.GetQuestEntryState("Apartment", 1) != QuestState.Success)
 			{
 				DialogueManager.StartConversation("Apartment");
-				Irene.GetComponent<Irene>().setPOI(Camera.main.transform);
+				Irene.GetComponent<NPCController>().setPOI(Camera.main.transform);
 			}
 		}
 	}

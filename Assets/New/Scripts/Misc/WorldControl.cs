@@ -6,16 +6,23 @@ using UnityEngine.AI;
 public class WorldControl : MonoBehaviour
 {
 
+	public static WorldControl singleton;
+
 	public GameObject woman;
 	public GameObject man;
 
 	public GameObject Player;
-	public script_Room_Control currentRoom;
-	public script_Room_Control lastRoom = null;
-	public script_Room_Control startingRoom;
+	public RoomControl currentRoom;
+	public RoomControl lastRoom = null;
+	public RoomControl startingRoom;
 	public GameObject[] allRooms;
 	public GameObject[] NavMeshPositionsJean;
 	public GameObject[] NavMeshPositionsIrene;
+
+	private void Awake()
+	{
+		singleton = this;
+	}
 
 	void Start()
 	{
@@ -29,7 +36,7 @@ public class WorldControl : MonoBehaviour
 
 	}
 
-	public void SetRoom(script_Room_Control room)
+	public void SetRoom(RoomControl room)
 	{
 		if (room != null)
 		{
@@ -45,12 +52,12 @@ public class WorldControl : MonoBehaviour
 	{
 		if (woman != null)
 		{
-			if (woman.GetComponent<Irene>().following == State.Following)
+			if (woman.GetComponent<NPCController>().following == State.Following)
 			{
 				Vector3 womanPos = NavMeshPositionsIrene[Random.Range(0, NavMeshPositionsIrene.Length - 1)].transform.position;
-				woman.GetComponent<Irene>().setDestination(womanPos);
+				woman.GetComponent<NPCController>().setDestination(womanPos);
 			}
-			else if (woman.GetComponent<Irene>().following == State.Following)
+			else if (woman.GetComponent<NPCController>().following == State.Following)
 			{
 
 			}

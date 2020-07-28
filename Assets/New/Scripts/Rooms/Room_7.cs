@@ -19,7 +19,7 @@ public class script_Room_7 : MonoBehaviour
 		if (QuestLog.GetQuestEntryState("Room 7", 1) == QuestState.Success
 			&& QuestLog.GetQuestEntryState("Room 7", 2) == QuestState.Success)
 		{
-			Door.GetComponent<WallDoor>().opened = true;
+			Door.GetComponent<DoorController>().opened = true;
 		}
 	}
 

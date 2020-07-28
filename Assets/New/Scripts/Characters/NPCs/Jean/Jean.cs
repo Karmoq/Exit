@@ -10,11 +10,6 @@ public class Jean : MonoBehaviour, Interactable
 	public State following = State.Following;
 	public Transform POI;
 
-	void Start()
-	{
-
-	}
-
 	void Update()
 	{
 		if (POI != null && !GetComponent<AgentToAnimation>().shouldMove)

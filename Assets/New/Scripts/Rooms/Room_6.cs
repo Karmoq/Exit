@@ -32,7 +32,7 @@ public class Room_6 : MonoBehaviour
 		}
 		if (obj1 && obj2 && obj3 && QuestLog.GetQuestEntryState("Room 6", 2) == QuestState.Success)
 		{
-			Door.GetComponent<WallDoor>().opened = true;
+			Door.GetComponent<DoorController>().opened = true;
 		}
 	}
 

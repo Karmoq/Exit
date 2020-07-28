@@ -68,7 +68,7 @@ public class script_Room_Interlog_2 : MonoBehaviour
 					room.SetActive(false);
 				}
 				HospitalRoof.SetActive(true);
-				Door.GetComponent<WallDoor>().setDoor(true);
+				Door.GetComponent<DoorController>().Open(true);
 
 				QuestLog.SetQuestEntryState("Interlog 2", 1, QuestState.Success);
 			}

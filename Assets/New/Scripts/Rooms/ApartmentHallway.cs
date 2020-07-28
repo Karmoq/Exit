@@ -32,7 +32,7 @@ public class ApartmentHallway : MonoBehaviour
 
 		if (QuestLog.GetQuestEntryState("ApartmentHallway", 2) == QuestState.Active)
 		{
-			Door.GetComponent<WallDoor>().setDoor(false);
+			Door.GetComponent<DoorController>().Open(false);
 			ParticleEffect.GetComponent<ParticleSystem>().stop();
 			ParticleEffect.GetComponent<AudioSource>().Stop();
 			QuestLog.SetQuestEntryState("ApartmentHallway", 2, QuestState.Success);
@@ -53,7 +53,7 @@ public class ApartmentHallway : MonoBehaviour
 
 		if (QuestLog.GetQuestEntryState("ApartmentHallway", 4) == QuestState.Active && counter >= 5)
 		{
-			Door.GetComponent<WallDoor>().setDoor(true);
+			Door.GetComponent<DoorController>().Open(true);
 			count = false;
 			QuestLog.SetQuestEntryState("ApartmentHallway", 4, QuestState.Success);
 		}
@@ -63,7 +63,7 @@ public class ApartmentHallway : MonoBehaviour
 
 	public void closeDoor()
 	{
-		Door.GetComponent<WallDoor>().setDoor(false);
+		Door.GetComponent<DoorController>().Open(false);
 		IreneEntered = true;
 	}
 
@@ -74,7 +74,7 @@ public class ApartmentHallway : MonoBehaviour
 			if (QuestLog.GetQuestEntryState("ApartmentHallway", 1) != QuestState.Success)
 			{
 				DialogueManager.StartConversation("ApartmentHallway");
-				Irene.GetComponent<Irene>().following = State.Controlled;
+				Irene.GetComponent<NPCController>().following = State.Controlled;
 				Irene.GetComponent<NavMeshAgent>().destination = IreneNextRoom.position;
 				Irene.GetComponent<NavMeshAgent>().speed = 5;
 			}

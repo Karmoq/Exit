@@ -38,7 +38,7 @@ public class Room_3 : MonoBehaviour
 			{
 				DialogueManager.StartConversation("Room 3");
 				QuestLog.SetQuestEntryState("Room 3", 2, QuestState.Success);
-				Door.GetComponent<WallDoor>().opened = true;
+				Door.GetComponent<DoorController>().opened = true;
 			}
 		}
 	}

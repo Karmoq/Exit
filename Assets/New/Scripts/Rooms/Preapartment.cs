@@ -6,7 +6,7 @@ using PixelCrushers.DialogueSystem;
 public class Preapartment : MonoBehaviour
 {
 
-	public GameObject Door;
+	public DoorController door;
 	public GameObject Irene;
 
 	public GameObject PlayerHead;
@@ -23,7 +23,7 @@ public class Preapartment : MonoBehaviour
 		if (Input.GetKeyDown(KeyCode.Alpha1))
 		{
 			DialogueManager.StartConversation("Preapartment");
-			Irene.GetComponent<Irene>().setPOI(PlayerHead.transform);
+			Irene.GetComponent<NPCController>().setPOI(PlayerHead.transform);
 
 		}
 
@@ -35,9 +35,9 @@ public class Preapartment : MonoBehaviour
 
 		if (QuestLog.GetQuestEntryState("Preapartment", 1) == QuestState.Success || Input.GetKeyDown(KeyCode.Y))
 		{
-			Door.GetComponent<WallDoor>().setDoor(true);
+			door.Open(true);
 		}
 
-		if (Input.GetKeyDown(KeyCode.V)) Door.GetComponent<WallDoor>().setDoor(false);
+		if (Input.GetKeyDown(KeyCode.V)) door.Open(false);
 	}
 }

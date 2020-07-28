@@ -10,7 +10,7 @@ public class script_HospitalRoom : MonoBehaviour
 	{
 		if (other.tag == "Player")
 		{
-			Door.GetComponent<WallDoor>().setDoor(true);
+			Door.GetComponent<DoorController>().Open(true);
 		}
 	}
 }
