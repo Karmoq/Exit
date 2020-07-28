@@ -4,6 +4,6 @@ using UnityEngine;
 
 public interface Interactable
 {
-    void interact();
-    void interact(float distance);
+	void Interact();
+	void Interact(float distance);
 }
