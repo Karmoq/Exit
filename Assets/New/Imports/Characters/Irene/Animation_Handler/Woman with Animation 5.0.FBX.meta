@@ -1,0 +1,428 @@
+fileFormatVersion: 2
+guid: ca57882961a15c947a11ee2c864ea29e
+timeCreated: 1498751229
+licenseType: Free
+ModelImporter:
+  serializedVersion: 19
+  fileIDToRecycleName:
+    100000: Bone002
+    100002: Bone003
+    100004: Woman Mesh
+    100006: //RootNode
+    100008: Woman_AnimationController_Pelvis
+    100010: Woman_Bone_Arm_Left_01
+    100012: Woman_Bone_Arm_Left_02
+    100014: Woman_Bone_Arm_Left_Nob
+    100016: Woman_Bone_Arm_Right_01
+    100018: Woman_Bone_Arm_Right_02
+    100020: Woman_Bone_Arm_Right_Nob
+    100022: Woman_Bone_Foot_Left_01
+    100024: Woman_Bone_Foot_Left_02
+    100026: Woman_Bone_Foot_Left_Nob
+    100028: Woman_Bone_Foot_Right_01
+    100030: Woman_Bone_Foot_Right_02
+    100032: Woman_Bone_Head
+    100034: Woman_Bone_Head_Nob
+    100036: Woman_Bone_Left_Hand_01
+    100038: Woman_Bone_Left_Hand_03
+    100040: Woman_Bone_Left_Hand_0i2
+    100042: Woman_Bone_Left_Hand_Nob
+    100044: Woman_Bone_Left_Thumb_01
+    100046: Woman_Bone_Left_Thumb_02
+    100048: Woman_Bone_Left_Thumb_03
+    100050: Woman_Bone_Left_Thumb_Nob
+    100052: Woman_Bone_Leg_Left_01
+    100054: Woman_Bone_Leg_Left_02
+    100056: Woman_Bone_Leg_Right_01
+    100058: Woman_Bone_Leg_Right_02
+    100060: Woman_Bone_Neck
+    100062: Woman_Bone_Pelvis
+    100064: Woman_Bone_Right_Hand_01
+    100066: Woman_Bone_Right_Hand_02
+    100068: Woman_Bone_Right_Hand_03
+    100070: Woman_Bone_Right_Hand_Nob
+    100072: Woman_Bone_Right_Thumb_01
+    100074: Woman_Bone_Right_Thumb_02
+    100076: Woman_Bone_Right_Thumb_03
+    100078: Woman_Bone_Right_Thumb_Nob
+    100080: Woman_Bone_Shoulder_Left
+    100082: Woman_Bone_Shoulder_Right
+    100084: Woman_Bone_Spine_01
+    100086: Woman_Bone_Spine_02
+    100088: Woman_Bone_Wrist_Left
+    100090: Woman_Bone_Wrist_Left_Nob
+    100092: Woman_Bone_Wrist_Right
+    100094: Woman_Bone_Wrist_Right_ Nob
+    400000: Bone002
+    400002: Bone003
+    400004: Woman Mesh
+    400006: //RootNode
+    400008: Woman_AnimationController_Pelvis
+    400010: Woman_Bone_Arm_Left_01
+    400012: Woman_Bone_Arm_Left_02
+    400014: Woman_Bone_Arm_Left_Nob
+    400016: Woman_Bone_Arm_Right_01
+    400018: Woman_Bone_Arm_Right_02
+    400020: Woman_Bone_Arm_Right_Nob
+    400022: Woman_Bone_Foot_Left_01
+    400024: Woman_Bone_Foot_Left_02
+    400026: Woman_Bone_Foot_Left_Nob
+    400028: Woman_Bone_Foot_Right_01
+    400030: Woman_Bone_Foot_Right_02
+    400032: Woman_Bone_Head
+    400034: Woman_Bone_Head_Nob
+    400036: Woman_Bone_Left_Hand_01
+    400038: Woman_Bone_Left_Hand_03
+    400040: Woman_Bone_Left_Hand_0i2
+    400042: Woman_Bone_Left_Hand_Nob
+    400044: Woman_Bone_Left_Thumb_01
+    400046: Woman_Bone_Left_Thumb_02
+    400048: Woman_Bone_Left_Thumb_03
+    400050: Woman_Bone_Left_Thumb_Nob
+    400052: Woman_Bone_Leg_Left_01
+    400054: Woman_Bone_Leg_Left_02
+    400056: Woman_Bone_Leg_Right_01
+    400058: Woman_Bone_Leg_Right_02
+    400060: Woman_Bone_Neck
+    400062: Woman_Bone_Pelvis
+    400064: Woman_Bone_Right_Hand_01
+    400066: Woman_Bone_Right_Hand_02
+    400068: Woman_Bone_Right_Hand_03
+    400070: Woman_Bone_Right_Hand_Nob
+    400072: Woman_Bone_Right_Thumb_01
+    400074: Woman_Bone_Right_Thumb_02
+    400076: Woman_Bone_Right_Thumb_03
+    400078: Woman_Bone_Right_Thumb_Nob
+    400080: Woman_Bone_Shoulder_Left
+    400082: Woman_Bone_Shoulder_Right
+    400084: Woman_Bone_Spine_01
+    400086: Woman_Bone_Spine_02
+    400088: Woman_Bone_Wrist_Left
+    400090: Woman_Bone_Wrist_Left_Nob
+    400092: Woman_Bone_Wrist_Right
+    400094: Woman_Bone_Wrist_Right_ Nob
+    4300000: Woman Mesh
+    7400000: Irene Dialogue 1
+    7400002: Irene Dialogue 2
+    9500000: //RootNode
+    13700000: Woman Mesh
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Irene Dialogue 1
+      takeName: Take 001
+      firstFrame: 777
+      lastFrame: 887
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Woman Mesh
+        weight: 1
+      - path: Woman_AnimationController_Pelvis
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Bone002
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02/Woman_Bone_Foot_Left_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02/Woman_Bone_Foot_Left_01/Woman_Bone_Foot_Left_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02/Woman_Bone_Foot_Left_01/Woman_Bone_Foot_Left_02/Woman_Bone_Foot_Left_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02/Woman_Bone_Foot_Right_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02/Woman_Bone_Foot_Right_01/Woman_Bone_Foot_Right_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02/Woman_Bone_Foot_Right_01/Woman_Bone_Foot_Right_02/Bone003
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Neck
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Neck/Woman_Bone_Head
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Neck/Woman_Bone_Head/Woman_Bone_Head_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Arm_Left_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01/Woman_Bone_Left_Hand_0i2
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01/Woman_Bone_Left_Hand_0i2/Woman_Bone_Left_Hand_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01/Woman_Bone_Left_Hand_0i2/Woman_Bone_Left_Hand_03/Woman_Bone_Left_Hand_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01/Woman_Bone_Left_Thumb_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01/Woman_Bone_Left_Thumb_02/Woman_Bone_Left_Thumb_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01/Woman_Bone_Left_Thumb_02/Woman_Bone_Left_Thumb_03/Woman_Bone_Right_Thumb_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Wrist_Left_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Arm_Right_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01/Woman_Bone_Right_Hand_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01/Woman_Bone_Right_Hand_02/Woman_Bone_Right_Hand_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01/Woman_Bone_Right_Hand_02/Woman_Bone_Right_Hand_03/Woman_Bone_Right_Hand_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01/Woman_Bone_Right_Thumb_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01/Woman_Bone_Right_Thumb_02/Woman_Bone_Right_Thumb_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01/Woman_Bone_Right_Thumb_02/Woman_Bone_Right_Thumb_03/Woman_Bone_Left_Thumb_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Wrist_Right_
+          Nob
+        weight: 1
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Irene Dialogue 2
+      takeName: Take 001
+      firstFrame: 1090
+      lastFrame: 1259
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Woman Mesh
+        weight: 1
+      - path: Woman_AnimationController_Pelvis
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Bone002
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02/Woman_Bone_Foot_Left_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02/Woman_Bone_Foot_Left_01/Woman_Bone_Foot_Left_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Left_01/Woman_Bone_Leg_Left_02/Woman_Bone_Foot_Left_01/Woman_Bone_Foot_Left_02/Woman_Bone_Foot_Left_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02/Woman_Bone_Foot_Right_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02/Woman_Bone_Foot_Right_01/Woman_Bone_Foot_Right_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Leg_Right_01/Woman_Bone_Leg_Right_02/Woman_Bone_Foot_Right_01/Woman_Bone_Foot_Right_02/Bone003
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Neck
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Neck/Woman_Bone_Head
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Neck/Woman_Bone_Head/Woman_Bone_Head_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Arm_Left_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01/Woman_Bone_Left_Hand_0i2
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01/Woman_Bone_Left_Hand_0i2/Woman_Bone_Left_Hand_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Hand_01/Woman_Bone_Left_Hand_0i2/Woman_Bone_Left_Hand_03/Woman_Bone_Left_Hand_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01/Woman_Bone_Left_Thumb_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01/Woman_Bone_Left_Thumb_02/Woman_Bone_Left_Thumb_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Left_Thumb_01/Woman_Bone_Left_Thumb_02/Woman_Bone_Left_Thumb_03/Woman_Bone_Right_Thumb_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Left/Woman_Bone_Arm_Left_01/Woman_Bone_Arm_Left_02/Woman_Bone_Wrist_Left/Woman_Bone_Wrist_Left_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Arm_Right_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01/Woman_Bone_Right_Hand_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01/Woman_Bone_Right_Hand_02/Woman_Bone_Right_Hand_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Hand_01/Woman_Bone_Right_Hand_02/Woman_Bone_Right_Hand_03/Woman_Bone_Right_Hand_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01/Woman_Bone_Right_Thumb_02
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01/Woman_Bone_Right_Thumb_02/Woman_Bone_Right_Thumb_03
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Right_Thumb_01/Woman_Bone_Right_Thumb_02/Woman_Bone_Right_Thumb_03/Woman_Bone_Left_Thumb_Nob
+        weight: 1
+      - path: Woman_AnimationController_Pelvis/Woman_Bone_Pelvis/Woman_Bone_Spine_01/Woman_Bone_Spine_02/Woman_Bone_Shoulder_Right/Woman_Bone_Arm_Right_01/Woman_Bone_Arm_Right_02/Woman_Bone_Wrist_Right/Woman_Bone_Wrist_Right_
+          Nob
+        weight: 1
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

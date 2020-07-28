@@ -1,0 +1,859 @@
+fileFormatVersion: 2
+guid: 9ce182a23a4bd4245b6ef05c53b40ecc
+timeCreated: 1497981978
+licenseType: Free
+ModelImporter:
+  serializedVersion: 19
+  fileIDToRecycleName:
+    100000: Man Mesh
+    100002: //RootNode
+    100004: Man_AnimationController_Pelvis
+    100006: Man_Bone_
+    100008: Man_Bone_Arm_Left_01
+    100010: Man_Bone_Arm_Left_02
+    100012: Man_Bone_Arm_Left_Nob
+    100014: Man_Bone_Arm_Right_01
+    100016: Man_Bone_Arm_Right_02
+    100018: Man_Bone_Arm_Right_Nob
+    100020: Man_Bone_Clavicle_Left
+    100022: Man_Bone_Clavicle_Right
+    100024: Man_Bone_Foot_Left_01
+    100026: Man_Bone_Foot_Left_02
+    100028: Man_Bone_Foot_Left_Nob
+    100030: Man_Bone_Foot_Right_01
+    100032: Man_Bone_Foot_Right_02
+    100034: Man_Bone_Foot_Right_Nob
+    100036: Man_Bone_Hand_Left_01
+    100038: Man_Bone_Hand_Left_02
+    100040: Man_Bone_Hand_Left_Nob
+    100042: Man_Bone_Hand_Right_01
+    100044: Man_Bone_Hand_Right_02
+    100046: Man_Bone_Hand_Right_Nob
+    100048: Man_Bone_Head
+    100050: Man_Bone_Head_Nob
+    100052: Man_Bone_Leg_Left_01
+    100054: Man_Bone_Leg_Left_02
+    100056: Man_Bone_Leg_Right_01
+    100058: Man_Bone_Leg_Right_02
+    100060: Man_Bone_Neck
+    100062: Man_Bone_Pelvis
+    100064: Man_Bone_Spine_02
+    100066: Man_Bone_Spine_02 1
+    100068: Man_Bone_Thumb_Left_01
+    100070: Man_Bone_Thumb_Left_02
+    100072: Man_Bone_Thumb_Left_Nob
+    100074: Man_Bone_Thumb_Right_01
+    100076: Man_Bone_Thumb_Right_02
+    100078: Man_Bone_Thumb_Right_Nob
+    100080: Man_Bone_Wrist_Left
+    100082: Man_Bone_Wrist_Right
+    400000: Man Mesh
+    400002: //RootNode
+    400004: Man_AnimationController_Pelvis
+    400006: Man_Bone_
+    400008: Man_Bone_Arm_Left_01
+    400010: Man_Bone_Arm_Left_02
+    400012: Man_Bone_Arm_Left_Nob
+    400014: Man_Bone_Arm_Right_01
+    400016: Man_Bone_Arm_Right_02
+    400018: Man_Bone_Arm_Right_Nob
+    400020: Man_Bone_Clavicle_Left
+    400022: Man_Bone_Clavicle_Right
+    400024: Man_Bone_Foot_Left_01
+    400026: Man_Bone_Foot_Left_02
+    400028: Man_Bone_Foot_Left_Nob
+    400030: Man_Bone_Foot_Right_01
+    400032: Man_Bone_Foot_Right_02
+    400034: Man_Bone_Foot_Right_Nob
+    400036: Man_Bone_Hand_Left_01
+    400038: Man_Bone_Hand_Left_02
+    400040: Man_Bone_Hand_Left_Nob
+    400042: Man_Bone_Hand_Right_01
+    400044: Man_Bone_Hand_Right_02
+    400046: Man_Bone_Hand_Right_Nob
+    400048: Man_Bone_Head
+    400050: Man_Bone_Head_Nob
+    400052: Man_Bone_Leg_Left_01
+    400054: Man_Bone_Leg_Left_02
+    400056: Man_Bone_Leg_Right_01
+    400058: Man_Bone_Leg_Right_02
+    400060: Man_Bone_Neck
+    400062: Man_Bone_Pelvis
+    400064: Man_Bone_Spine_02
+    400066: Man_Bone_Spine_02 1
+    400068: Man_Bone_Thumb_Left_01
+    400070: Man_Bone_Thumb_Left_02
+    400072: Man_Bone_Thumb_Left_Nob
+    400074: Man_Bone_Thumb_Right_01
+    400076: Man_Bone_Thumb_Right_02
+    400078: Man_Bone_Thumb_Right_Nob
+    400080: Man_Bone_Wrist_Left
+    400082: Man_Bone_Wrist_Right
+    4300000: Man Mesh
+    7400000: Jean WalkLoop
+    7400002: Jean Idle 1
+    7400004: Jean Idle 2
+    7400006: DieTest
+    7400008: ReviveTest
+    9500000: //RootNode
+    13700000: Man Mesh
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Jean WalkLoop
+      takeName: Take 001
+      firstFrame: 15
+      lastFrame: 103
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Man Mesh
+        weight: 1
+      - path: Man_AnimationController_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02/Man_Bone_Foot_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02/Man_Bone_Foot_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Arm_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02/Man_Bone_Hand_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02/Man_Bone_Thumb_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Arm_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02/Man_Bone_Hand_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02/Man_Bone_Thumb_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head/Man_Bone_Head_Nob
+        weight: 1
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Jean Idle 1
+      takeName: Take 001
+      firstFrame: 115
+      lastFrame: 300
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Man Mesh
+        weight: 1
+      - path: Man_AnimationController_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02/Man_Bone_Foot_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02/Man_Bone_Foot_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Arm_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02/Man_Bone_Hand_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02/Man_Bone_Thumb_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Arm_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02/Man_Bone_Hand_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02/Man_Bone_Thumb_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head/Man_Bone_Head_Nob
+        weight: 1
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Jean Idle 2
+      takeName: Take 001
+      firstFrame: 520
+      lastFrame: 640
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Man Mesh
+        weight: 1
+      - path: Man_AnimationController_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02/Man_Bone_Foot_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02/Man_Bone_Foot_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Arm_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02/Man_Bone_Hand_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02/Man_Bone_Thumb_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Arm_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02/Man_Bone_Hand_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02/Man_Bone_Thumb_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head/Man_Bone_Head_Nob
+        weight: 1
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: DieTest
+      takeName: Take 001
+      firstFrame: 640
+      lastFrame: 754
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Man Mesh
+        weight: 1
+      - path: Man_AnimationController_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02/Man_Bone_Foot_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02/Man_Bone_Foot_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Arm_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02/Man_Bone_Hand_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02/Man_Bone_Thumb_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Arm_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02/Man_Bone_Hand_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02/Man_Bone_Thumb_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head/Man_Bone_Head_Nob
+        weight: 1
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: ReviveTest
+      takeName: Take 001
+      firstFrame: 754
+      lastFrame: 900
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Man Mesh
+        weight: 1
+      - path: Man_AnimationController_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Left_01/Man_Bone_Leg_Left_02/Man_Bone_Foot_Left_01/Man_Bone_Foot_Left_02/Man_Bone_Foot_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Leg_Right_01/Man_Bone_Leg_Right_02/Man_Bone_Foot_Right_01/Man_Bone_Foot_Right_02/Man_Bone_Foot_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Arm_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Hand_Left_01/Man_Bone_Hand_Left_02/Man_Bone_Hand_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Left/Man_Bone_Arm_Left_01/Man_Bone_Arm_Left_02/Man_Bone_Wrist_Left/Man_Bone_Thumb_Left_01/Man_Bone_Thumb_Left_02/Man_Bone_Thumb_Left_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Arm_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Hand_Right_01/Man_Bone_Hand_Right_02/Man_Bone_Hand_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Clavicle_Right/Man_Bone_Arm_Right_01/Man_Bone_Arm_Right_02/Man_Bone_Wrist_Right/Man_Bone_Thumb_Right_01/Man_Bone_Thumb_Right_02/Man_Bone_Thumb_Right_Nob
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head
+        weight: 1
+      - path: Man_AnimationController_Pelvis/Man_Bone_Pelvis/Man_Bone_Spine_02/Man_Bone_Spine_02
+          1/Man_Bone_Neck/Man_Bone_Head/Man_Bone_Head_Nob
+        weight: 1
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 2
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
